@@ -1,0 +1,6 @@
+{
+  "name": "CRL Expiry Monitor",
+  "description": "Monitor and track transition status of Certificate Revocation Lists, remaining days, alerts, and exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
